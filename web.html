@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fullstack.us - Full-Service Web Development</title>
-    <meta name="description" content="Fullstack.us provides full-stack web development, consulting, and design services for businesses of all sizes.">
+    <title>Fullstacks.us - Transform Your Business Through Strategic Automation</title>
+    <meta name="description" content="Fullstacks.us eliminates tech debt, automates repetitive tasks, and frees your team to focus on revenue-impacting work. Discover measurable ROI and sustainable growth.">
     <link href="https://fonts.googleapis.com/css?family=Inter:400,600&display=swap" rel="stylesheet">
     <style>
         body {
@@ -16,137 +16,490 @@
         }
         header {
             background: #0d1128;
-            padding: 2rem 0;
+            padding: 2rem 0 1rem 0;
             text-align: center;
             color: #fff;
         }
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
+        .logo {
+            font-size: 2.2rem;
+            font-weight: 700;
             letter-spacing: 2px;
-        }
-        header p {
-            margin: 0.5rem 0 0 0;
-            font-size: 1.25rem;
-            opacity: 0.85;
+            margin-bottom: 0.5rem;
         }
         nav {
             background: #141a36;
-            padding: 0.5rem 0;
+            padding: 0.6rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
         }
         nav a {
             color: #fff;
-            margin: 0 1.2rem;
+            margin: 0 1rem;
             text-decoration: none;
             font-weight: 600;
             font-size: 1rem;
             transition: color 0.2s;
+            display: inline-block;
         }
         nav a:hover {
             color: #ffa600;
         }
+        .nav-right {
+            float: right;
+        }
+        .hero {
+            background: linear-gradient(90deg,#0d1128 70%,#ffa600 100%);
+            color: #fff;
+            padding: 3rem 2rem 2rem 2rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero .subtitle {
+            font-size: 1.25rem;
+            opacity: 0.92;
+            margin-bottom: 2rem;
+        }
+        .stats {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            margin: 2rem 0 2.5rem 0;
+        }
+        .stat {
+            background: #fff;
+            color: #0d1128;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(20,26,54,0.10);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            min-width: 120px;
+        }
+        .stat .number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffa600;
+        }
+        .cta-buttons {
+            margin: 2.5rem 0 0 0;
+        }
+        .cta-btn {
+            display: inline-block;
+            background: #ffa600;
+            color: #fff;
+            text-decoration: none;
+            padding: 1rem 2.5rem;
+            border-radius: 7px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0 1rem 1rem 0;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .cta-btn.secondary {
+            background: #141a36;
+            border: 2px solid #ffa600;
+            color: #ffa600;
+        }
+        .cta-btn:hover {
+            background: #ff8500;
+        }
         main {
-            max-width: 900px;
+            max-width: 1100px;
             margin: 2rem auto;
             background: #fff;
             border-radius: 10px;
             box-shadow: 0 6px 30px rgba(20,26,54,0.09);
-            padding: 2rem;
+            padding: 2rem 2rem 1rem 2rem;
         }
-        .services {
+        section {
+            margin-bottom: 3rem;
+        }
+        .who-we-help {
             display: flex;
             flex-wrap: wrap;
             gap: 2rem;
-            margin: 2rem 0;
         }
-        .service {
-            flex: 1 1 240px;
+        .help-card {
+            flex: 1 1 260px;
             background: #f9fafc;
             border-radius: 8px;
             padding: 1.5rem;
             box-shadow: 0 2px 10px rgba(20,26,54,0.06);
-        }
-        .service h3 {
-            margin-top: 0;
-            color: #0d1128;
-        }
-        .cta {
-            margin: 3rem 0 0 0;
             text-align: center;
         }
-        .cta a {
+        .help-card .emoji {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .help-card .title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+        .help-card .desc {
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+        }
+        .pain-points {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+        .pain {
+            flex: 1 1 180px;
+            background: #f0f4fb;
+            border-radius: 7px;
+            padding: 1rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        .pain .emoji {
+            font-size: 2rem;
+            margin-bottom: 0.3rem;
+        }
+        .process {
+            margin: 2rem 0;
+        }
+        .step {
+            background: #f9fafc;
+            border-radius: 8px;
+            margin-bottom: 1.2rem;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(20,26,54,0.06);
+        }
+        .step-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #0d1128;
+        }
+        .step ul {
+            padding-left: 1.2rem;
+            margin: 0.3rem 0;
+        }
+        .portfolio {
+            margin-top: 2.6rem;
+        }
+        .brands {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .brand-card {
+            flex: 1 1 260px;
+            background: #f9fafc;
+            border-radius: 8px;
+            padding: 1.3rem;
+            box-shadow: 0 2px 10px rgba(20,26,54,0.05);
+            margin-bottom: 1.5rem;
+        }
+        .brand-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: #0d1128;
+        }
+        .brand-status {
+            font-size: 0.97rem;
+            font-weight: 500;
+            color: #ffa600;
+            margin-bottom: 0.4rem;
+        }
+        .brand-desc {
+            font-size: 1rem;
+            margin-bottom: 0.7rem;
+        }
+        .brand-links a {
+            display: inline-block;
             background: #ffa600;
             color: #fff;
             text-decoration: none;
-            padding: 0.8rem 2.2rem;
-            border-radius: 6px;
-            font-size: 1.1rem;
+            padding: 0.35rem 1rem;
+            border-radius: 5px;
+            font-size: 0.97rem;
             font-weight: 600;
-            transition: background 0.2s;
+            margin-right: 0.6rem;
+            margin-bottom: 0.5rem;
         }
-        .cta a:hover {
+        .brand-links a:hover {
             background: #ff8500;
+        }
+        .impact-stats {
+            margin: 2rem 0 2.5rem 0;
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .impact {
+            background: #fff;
+            color: #0d1128;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(20,26,54,0.10);
+            padding: 1.3rem 2rem;
+            text-align: center;
+            min-width: 120px;
+        }
+        .impact .number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #ffa600;
+        }
+        .actions {
+            text-align: center;
+            margin: 2.5rem 0 2rem 0;
         }
         footer {
             background: #0d1128;
             color: #fff;
             text-align: center;
             padding: 1.2rem 0;
-            margin-top: 3rem;
-            font-size: 0.95rem;
+            margin-top: 1.5rem;
+            font-size: 0.98rem;
         }
-        @media (max-width: 700px) {
-            .services { flex-direction: column; }
+        @media (max-width: 900px) {
+            .stats, .impact-stats, .brands, .who-we-help, .pain-points { flex-direction: column; }
             main { padding: 1rem; }
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Fullstack.us</h1>
-        <p>Your Partner for Full-Stack Web Development & Digital Solutions</p>
+        <div class="logo">Fullstacks.us</div>
     </header>
     <nav>
+        <a href="#home">Home</a>
         <a href="#services">Services</a>
-        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
         <a href="#contact">Contact</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#login" style="float:right;">Login</a>
+        <a href="#signup" style="float:right;">Sign Up</a>
     </nav>
+    <section class="hero" id="home">
+        <h1>Transform Your Business Through Strategic Automation</h1>
+        <div class="subtitle">
+            We eliminate tech debt, automate repetitive tasks, and free your team to focus on revenue-impacting work.<br>
+            Get a dependable tech partner that delivers measurable ROI and sustainable growth.
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <div class="number">40%+</div>
+                Efficiency Improvement
+            </div>
+            <div class="stat">
+                <div class="number">$50K+</div>
+                Annual Savings
+            </div>
+            <div class="stat">
+                <div class="number">95%+</div>
+                Client Satisfaction
+            </div>
+        </div>
+        <div class="cta-buttons">
+            <a class="cta-btn" href="#contact">Get Free Assessment</a>
+            <a class="cta-btn secondary" href="#process">See How It Works</a>
+        </div>
+    </section>
     <main>
-        <section id="services">
-            <h2>Our Services</h2>
-            <div class="services">
-                <div class="service">
-                    <h3>Custom Web Development</h3>
-                    <p>From simple websites to complex web applications, we build scalable and secure solutions tailored to your business needs.</p>
+        <section id="who-we-help">
+            <h2 style="text-align:center;">Perfect For Growing Businesses</h2>
+            <div class="who-we-help">
+                <div class="help-card">
+                    <div class="emoji">🏢</div>
+                    <div class="title">Growing Businesses</div>
+                    <div class="desc">Held back by tech debt, manual processes, and disconnected systems. You need a strategic technology partner to eliminate bottlenecks and automate repetitive work.</div>
+                    <a class="cta-btn" href="#contact">Get Free Assessment</a>
                 </div>
-                <div class="service">
-                    <h3>UI/UX Design</h3>
-                    <p>Our designers create intuitive and engaging digital experiences that delight users and drive results.</p>
+                <div class="help-card">
+                    <div class="emoji">💼</div>
+                    <div class="title">Senior Developers</div>
+                    <div class="desc">Join our curated network of proven freelancers. Work on high-impact projects with ready-to-code environments while we handle client acquisition and project management.</div>
+                    <a class="cta-btn secondary" href="#signup">Join Our Network</a>
                 </div>
-                <div class="service">
-                    <h3>Cloud & DevOps</h3>
-                    <p>Deploy, manage, and scale your applications with our DevOps and cloud infrastructure expertise.</p>
-                </div>
-                <div class="service">
-                    <h3>Consulting & Training</h3>
-                    <p>Get expert guidance, code reviews, and training to upskill your team and accelerate your projects.</p>
+                <div class="help-card">
+                    <div class="emoji">🚀</div>
+                    <div class="title">Emerging Talent</div>
+                    <div class="desc">Work exclusively on our internal brands and systems. Gain real-world experience with senior mentorship, build your portfolio, and earn a path to equity.</div>
+                    <a class="cta-btn" href="#incubation">Join Incubation</a>
                 </div>
             </div>
         </section>
-        <section id="about">
-            <h2>About Fullstack.us</h2>
-            <p>Fullstack.us is a team of passionate developers, designers, and cloud experts committed to delivering high-quality software solutions. We help startups, SMBs, and enterprises turn their ideas into reality, leveraging modern technologies and best practices.</p>
+        <section id="pain-points">
+            <h2 style="text-align:center;">Common Pain Points We Solve</h2>
+            <div class="pain-points">
+                <div class="pain">
+                    <div class="emoji">🐌</div>
+                    Slow Manual Processes<br>
+                    <small>Repetitive tasks consuming valuable time</small>
+                </div>
+                <div class="pain">
+                    <div class="emoji">🔧</div>
+                    Technical Debt<br>
+                    <small>Legacy systems slowing growth</small>
+                </div>
+                <div class="pain">
+                    <div class="emoji">🔗</div>
+                    Disconnected Systems<br>
+                    <small>Data silos and integration issues</small>
+                </div>
+                <div class="pain">
+                    <div class="emoji">📈</div>
+                    Scaling Challenges<br>
+                    <small>Systems not growing with business</small>
+                </div>
+            </div>
+        </section>
+        <section id="process" class="process">
+            <h2 style="text-align:center;">How We Transform Your Business</h2>
+            <div class="step">
+                <div class="step-title">1. Discovery & Assessment</div>
+                <ul>
+                    <li>Technical Audit: Code quality, architecture, security, and performance analysis</li>
+                    <li>Workflow Mapping: Document current processes and identify automation opportunities</li>
+                    <li>ROI Analysis: Quantify potential savings and revenue impact</li>
+                </ul>
+                <b>Deliverable:</b> Detailed assessment report with automation roadmap and ROI projections
+            </div>
+            <div class="step">
+                <div class="step-title">2. Quick Wins Implementation</div>
+                <ul>
+                    <li>Automate data entry and form processing</li>
+                    <li>Email automation and notifications</li>
+                    <li>Report generation and distribution</li>
+                    <li>Basic workflow automation</li>
+                </ul>
+                <b>Expected Results:</b> 10-20 hours saved per week, $500-1,000 cost reduction weekly, 80-90% error reduction, 300-500% ROI within first month
+            </div>
+            <div class="step">
+                <div class="step-title">3. Core System Development</div>
+                <ul>
+                    <li>Custom automation workflows</li>
+                    <li>API integrations and data sync</li>
+                    <li>Dashboard and reporting systems</li>
+                    <li>AI-powered features and insights</li>
+                </ul>
+                <b>Business Impact:</b> 30-50 hours saved per week, 60-80% process efficiency improvement, 95%+ data accuracy improvement, 400-600% ROI within 3 months
+            </div>
+            <div class="step">
+                <div class="step-title">4. Ongoing Partnership</div>
+                <ul>
+                    <li>Monthly Reviews: Performance optimization and new opportunities</li>
+                    <li>Quarterly Planning: Strategic roadmap and technology updates</li>
+                    <li>24/7 Support: Continuous monitoring and issue resolution</li>
+                </ul>
+            </div>
+        </section>
+        <section class="impact-stats">
+            <div class="impact">
+                <div class="number">95%+</div>
+                Client Satisfaction
+            </div>
+            <div class="impact">
+                <div class="number">40%+</div>
+                Efficiency Improvement
+            </div>
+            <div class="impact">
+                <div class="number">80%+</div>
+                See ROI in 3 Months
+            </div>
+            <div class="impact">
+                <div class="number">$50K+</div>
+                Annual Savings
+            </div>
+        </section>
+        <section id="portfolio" class="portfolio">
+            <h2 style="text-align:center;">Our Innovation Portfolio</h2>
+            <div class="brands">
+                <div class="brand-card">
+                    <div class="brand-title">168For 40 <span style="font-size:0.9rem;color:#555;">(168for40.org)</span></div>
+                    <div class="brand-status">In Development · Healthcare Automation</div>
+                    <div class="brand-desc">Comprehensive fitness and wellness platform for people over 40, featuring personalized workout plans, nutrition guidance, and community support.</div>
+                    <div class="brand-links">
+                        <a href="https://168for40.org" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-title">Ammo 500 <span style="font-size:0.9rem;color:#555;">(ammo500.click)</span></div>
+                    <div class="brand-status">Concept · Inventory Automation</div>
+                    <div class="brand-desc">Professional-grade ammunition tracking for ranges, gun stores, and enthusiasts with advanced inventory management and compliance features.</div>
+                    <div class="brand-links">
+                        <a href="https://ammo500.click" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-title">Aqualogic <span style="font-size:0.9rem;color:#555;">(aqualogic.click)</span></div>
+                    <div class="brand-status">In Development · IoT & Smart Systems</div>
+                    <div class="brand-desc">IoT-powered water management system for businesses and homeowners to monitor, analyze, and optimize water usage.</div>
+                    <div class="brand-links">
+                        <a href="https://aqualogic.click" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-title">Aqualogicdivers <span style="font-size:0.9rem;color:#555;">(aqualogicdivers.com)</span></div>
+                    <div class="brand-status">Concept · Professional Services</div>
+                    <div class="brand-desc">Platform for professional divers: equipment sales, training programs, certification tracking, and dive planning tools.</div>
+                    <div class="brand-links">
+                        <a href="https://aqualogicdivers.com" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-title">Bellaamour <span style="font-size:0.9rem;color:#555;">(bellaamour.me)</span></div>
+                    <div class="brand-status">In Development · AI-Powered E-commerce</div>
+                    <div class="brand-desc">Marketplace for luxury beauty products, wellness services, and personalized beauty consultations with AI-powered recommendations.</div>
+                    <div class="brand-links">
+                        <a href="https://bellaamour.me" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-title">Bigback <span style="font-size:0.9rem;color:#555;">(bigback.click)</span></div>
+                    <div class="brand-status">Concept · Healthcare Automation</div>
+                    <div class="brand-desc">Back health platform featuring posture analysis, exercise programs, pain tracking, and professional consultation services.</div>
+                    <div class="brand-links">
+                        <a href="https://bigback.click" target="_blank">Visit Site</a>
+                        <a href="#">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="impact-stats" style="margin-top:2rem;">
+                <div class="impact">
+                    <div class="number">9+</div>
+                    Active Brands
+                </div>
+                <div class="impact">
+                    <div class="number">8</div>
+                    Categories
+                </div>
+                <div class="impact">
+                    <div class="number">60%</div>
+                    In Development
+                </div>
+                <div class="impact">
+                    <div class="number">$2M+</div>
+                    Portfolio Value
+                </div>
+            </div>
+        </section>
+        <section class="actions">
+            <h2>Ready to Build Something Amazing?</h2>
+            <div>
+                <a class="cta-btn" href="#portfolio">Explore All Brands</a>
+                <a class="cta-btn secondary" href="#contact">Start as Client</a>
+                <a class="cta-btn" href="#signup">Start as Freelancer</a>
+                <a class="cta-btn secondary" href="#incubation">Join Incubation</a>
+            </div>
         </section>
         <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Ready to start your project or have questions? Reach out to our team today!</p>
-            <div class="cta">
-                <a href="mailto:hello@fullstack.us">Email Us: hello@fullstack.us</a>
-            </div>
-        </section>
-    </main>
-    <footer>
-        &copy; 2025 Fullstack.us &mdash; All rights reserved.
-    </footer>
-</body>
-</html>
+            <h2>Contact</h2>
+            <p>Start your assessment, join our network, or learn m
